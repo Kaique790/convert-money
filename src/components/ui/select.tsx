@@ -11,12 +11,13 @@ interface SelectProps extends SelectHTMLAttributes<HTMLSelectElement> {
   options: option[];
 }
 
-export function Select({ className, options }: SelectProps) {
+export function Select({ className, options, ...props }: SelectProps) {
   return (
     <div className="relative w-full max-w-[280px]">
-      <select // Repassa value, onChange, etc.
+      <select
+        {...props}
         className={cn(
-          "w-full border border-white bg-[#1d1d1dcb] h-[88px] appearance-none rounded-xl py-4 px-12 text-white ",
+          "w-full border border-white outline-0 bg-[#1d1d1dcb] h-[88px] appearance-none rounded-xl py-4 px-12 text-white ",
           className
         )}
       >
