@@ -114,7 +114,7 @@ export function ConversionForm() {
         </Button>
       </div>
 
-      <div className="flex py-12 w-[280px] font-semibold bg-white/70 items-center justify-center text-lg text-black rounded-xl">
+      <div className="flex py-12 w-[280px] backdrop-blur-xs font-semibold bg-white/70 items-center justify-center text-lg text-black rounded-xl">
         <p>{Number(convertedValue).toFixed(2)}</p>
       </div>
     </form>

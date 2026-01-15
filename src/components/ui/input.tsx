@@ -8,7 +8,7 @@ export function Input({ className, type, ...props }: InputProps) {
     <input
       {...props}
       className={cn(
-        "border border-white bg-[#1d1d1dcb] outline-0 w-full max-w-[280px] flex gap-4 rounded-xl py-8 px-12",
+        "border border-white backdrop-blur-xs bg-[#1d1d1dcb] outline-0 w-full max-w-[280px] flex gap-4 rounded-xl py-8 px-12",
         className
       )}
       type={type}
