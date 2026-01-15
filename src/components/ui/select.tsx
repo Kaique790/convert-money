@@ -1,17 +1,12 @@
-import type { SelectHTMLAttributes } from "react";
+import type { ReactNode, SelectHTMLAttributes } from "react";
 import { cn } from "../../lib/utils";
 import { CaretDownIcon } from "@phosphor-icons/react";
 
-interface option {
-  value: string;
-  name: string;
-}
-
 interface SelectProps extends SelectHTMLAttributes<HTMLSelectElement> {
-  options: option[];
+  children: ReactNode;
 }
 
-export function Select({ className, options, ...props }: SelectProps) {
+export function Select({ children, className, ...props }: SelectProps) {
   return (
     <div className="relative w-full max-w-[280px]">
       <select
@@ -21,15 +16,7 @@ export function Select({ className, options, ...props }: SelectProps) {
           className
         )}
       >
-        {options.map((op) => (
-          <option
-            key={op.value}
-            value={op.value}
-            className="bg-[#1d1d1d] text-white"
-          >
-            {op.name}
-          </option>
-        ))}
+        {children}
       </select>
       <div className="absolute top-[50%] translate-y-[-50%] right-12 flex items-center text-white">
         <CaretDownIcon size={20} weight="bold" />
