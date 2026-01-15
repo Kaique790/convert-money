@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@theme {
+  --font-title: "Poppins", sans-serif;
+  --font-default: "Inter", sans-serif;
+
+  --color-primary: #748cff;
+  --color-secondary: #fffb87;
+}
+
+body {
+  overflow-x: hidden;
+
+  font-family: var(--font-default);
+  color: white;
+}
+
+.bg-hero {
+  background-image: url("./assets/bg.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 100%;
+
+    opacity: 0.9;
+
+    background-image: linear-gradient(to right, #000000, #000000e1, #00000069);
+    top: 0;
+    left: 0;
+  }
+}
